@@ -8,8 +8,8 @@ Welcome to the documentation for The Univers of Things, a responsive Vue.js Sing
 
 [**Architecture**](https://github.com/Alexapop/project-p5-digital-academy-team2-the-univers-of-things/wiki/Architecture)
 
-[**Testing**](https://github.com/Alexapop/project-p5-digital-academy-team2-the-univers-of-things/wiki/Testing)
-
 [**Project Management**](https://github.com/Alexapop/project-p5-digital-academy-team2-the-univers-of-things/wiki/Project-Management)
+
+[**Testing**](https://github.com/Alexapop/project-p5-digital-academy-team2-the-univers-of-things/wiki/Testing)
 
 [**Deployment**](https://github.com/Alexapop/project-p5-digital-academy-team2-the-univers-of-things/wiki/Deployment)
