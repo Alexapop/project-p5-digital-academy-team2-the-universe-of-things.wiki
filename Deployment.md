@@ -1,4 +1,3 @@
-# Deployment
 
 The application is deployed on **GitHub Pages** using **GitHub Actions**.
 
